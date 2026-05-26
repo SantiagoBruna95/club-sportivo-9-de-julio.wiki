@@ -1,4 +1,4 @@
-## Ceremonias Scrum
+# Ceremonias Scrum
 
 - [[Planning]]
 
