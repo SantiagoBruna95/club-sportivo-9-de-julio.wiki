@@ -1,1 +1,7 @@
-a
+## Planning
+
+## Daily
+
+## Review
+
+## Retrospective
