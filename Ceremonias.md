@@ -1,13 +1,9 @@
-# Ceremonias
+# Ceremonias Scrum
 
-## Planning
-[[Planning]]
+- [[Planning]]
 
-## Daily
-[[Daily]]
+- [[Daily]]
 
-## Review
-[[Review]]
+- [[Review]]
 
-## Retrospective
-[[Retrospective]]
+- [[Retrospective]]
