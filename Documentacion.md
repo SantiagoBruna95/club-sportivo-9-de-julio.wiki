@@ -40,4 +40,4 @@ El proyecto se organiza mediante:
 
 ## Repositorio
 
-:contentReference[oaicite:0]{index=0}
+[:contentReference[oaicite:0]{index=0}](https://github.com/SantiagoBruna95/club-sportivo-9-de-julio.git)
