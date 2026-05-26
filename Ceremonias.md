@@ -1,7 +1,1 @@
-- [[Planning]]
-
-- [[Daily]]
-
-- [[Review]]
-
-- [[Retrospective]]
+ceremonias
