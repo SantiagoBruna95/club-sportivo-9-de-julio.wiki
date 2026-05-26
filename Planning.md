@@ -21,4 +21,4 @@ Se definieron las tareas correspondientes a cada sprint y se organizaron mediant
 
 ---
 
-[[← Volver a Ceremonias]]
+[[← Volver a la página principal|Ceremonias]]
