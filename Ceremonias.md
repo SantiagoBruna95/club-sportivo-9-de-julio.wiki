@@ -1,13 +1,13 @@
 # Ceremonias Scrum
 
-## Sprint Planning
+## Planning
 [[Planning]]
 
-## Daily Standup
+## Daily
 [[Daily]]
 
-## Sprint Review
+## Review
 [[Review]]
 
-## Sprint Retrospective
+## Retrospective
 [[Retrospective]]
