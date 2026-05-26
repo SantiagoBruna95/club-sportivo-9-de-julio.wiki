@@ -1,43 +1,43 @@
-# Documentación del Proyecto
+# ⚽ Documentación del Proyecto
 
-## Descripción General
+## 📖 Descripción General
 
 Sistema web institucional desarrollado para el Club Sportivo 9 de Julio.
 
 ---
 
-## Funcionalidades Principales
+## 🚀 Funcionalidades Principales
 
-- Noticias institucionales
-- Gestión de socios
-- Carnet digital con QR
-- Pago online de cuotas
-- Venta de entradas
-- Tienda online
-- Calendario de eventos
-- Resultados deportivos
-
----
-
-## Arquitectura
-
-- Frontend desarrollado en React
-- Backend desarrollado con Java Spring Boot
-- Base de datos PostgreSQL
+- 📰 Noticias institucionales
+- 👥 Gestión de socios
+- 🎟️ Carnet digital con QR
+- 💳 Pago online de cuotas
+- 🎫 Venta de entradas
+- 🛒 Tienda online
+- 📅 Calendario de eventos
+- 🏆 Resultados deportivos
 
 ---
 
-## Gestión del Proyecto
+## 🏗️ Arquitectura
+
+- ⚛️ Frontend desarrollado en React
+- ☕ Backend desarrollado con Java Spring Boot
+- 🐘 Base de datos PostgreSQL
+
+---
+
+## 📋 Gestión del Proyecto
 
 El proyecto se organiza mediante:
 
-- Historias de Usuario (HU)
-- Technical Tasks (TK)
-- Milestones (Sprints)
-- Project Kanban
+- 🧩 Historias de Usuario (HU)
+- 🛠️ Technical Tasks (TK)
+- 🎯 Milestones (Sprints)
+- 📌 Project Kanban
 
 ---
 
-## Repositorio
+## 🔗 Repositorio
 
-[:contentReference[oaicite:0]{index=0}](https://github.com/SantiagoBruna95/club-sportivo-9-de-julio.git)
+- [Repositorio del proyecto](https://github.com/SantiagoBruna95/club-sportivo-9-de-julio.git)
