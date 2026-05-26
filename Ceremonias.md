@@ -1,13 +1,5 @@
 # Ceremonias Scrum
 
-- [[Planning]]
-
-- [[Daily]]
-
-- [[Review]]
-
-- [[Retrospective]]
-
 ## Planning
 (acá va la información de Planning)
 
