@@ -1,6 +1,6 @@
 # 📅 Planning
 
-Planificar las actividades y funcionalidades a desarrollar durante cada sprint del proyecto.
+Al inicio de cada sprint, aprovechamos los días de clase y también nos metemos a llamadas en Discord para definir qué es lo próximo que vamos a armar. En estos encuentros nos ponemos a revisar qué nos falta del sistema del Club, metiéndonos de lleno en módulos como la gestión de socios, las entradas o la tienda digital. También dividimos las Historias de Usuario en tareas más chicas, como armar las tablas en la base de datos o desarrollar los endpoints. 
 
 ## 🛠️ Actividades realizadas
 
@@ -19,7 +19,7 @@ Se definieron las tareas correspondientes a cada sprint y se organizaron mediant
 
 # ☀️ Daily
 
-Realizar un seguimiento diario del avance del proyecto y detectar posibles bloqueos o dificultades.
+Nos mantenemos comunicados todos los días por nuestro grupo de WhatsApp. Ahí cada uno va mandando qué estuvo haciendo, en qué parte se va a meter a trabajar ahora y si se trabó con algún problema técnico para que los demás le demos una mano. Para complementar esto y no perder el seguimiento, creamos el tablero Kanban en GitHub Projects para ir moviendo las tarjetas de columna y que todos sepamos en qué estado real está el proyecto.
 
 ## 📌 Temas tratados
 
@@ -36,7 +36,7 @@ Reuniones breves de aproximadamente 15 minutos.
 
 # 🔎 Review
 
-Presentar y revisar las funcionalidades desarrolladas durante el sprint.
+Al final de cada sprint, en la clase o en una llamada, resolvemos si hay algo que quedo mal con los archivos y probamos que todo ande bien. Después, tambien en la clase aprovechamos la devolucion del profesor que nos da, para ver qué hicimos bien y qué detalles lógicos o visuales tenemos que ajustar para dejar la entrega lista.
 
 ## 🛠️ Actividades realizadas
 
@@ -53,7 +53,7 @@ Se validaron las funcionalidades completadas y se identificaron mejoras para los
 
 # 🔄 Retrospective
 
-Analizar el trabajo realizado durante el sprint para mejorar la organización y el proceso de desarrollo.
+Al terminar las entregas, charlarlamos sobre cómo nos fue como grupo y ver qué podemos mejorar, sobre todo en la organización de las tareas y comunicacion como equipo. Esto nos sirve un montón para darnos cuenta de los errores a tiempo, no volver a cometerlos en las futuras entregas y estar mejor organizados para lo que queda del proyecto.
 
 ## 🌟 Aspectos positivos
 
