@@ -1,7 +1,5 @@
 # ⚽ Documentación del Proyecto
 
-https://drive.google.com/drive/folders/1MIYvSaWn6AzdISiC5yLS6B7ThpjPVfIv?usp=drive_link
-
 ## 📖 Descripción General
 
 Sistema web institucional desarrollado para el Club Sportivo 9 de Julio.
