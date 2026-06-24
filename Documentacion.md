@@ -1,5 +1,3 @@
-# ⚽ Documentación del Proyecto
-
 ## 📖 Descripción General
 
 Sistema web institucional desarrollado para el Club Sportivo 9 de Julio.
