@@ -37,6 +37,7 @@ El proyecto se organiza mediante:
 ---
 
 ## 🔗 Documentación
+Esta sección reúne toda la documentación utilizada durante el desarrollo del sistema web para el Club Sportivo 9 de Julio.
 
 - [Repositorio del proyecto](https://github.com/SantiagoBruna95/club-sportivo-9-de-julio.git)
 
