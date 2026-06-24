@@ -52,3 +52,5 @@ Esta sección reúne toda la documentación utilizada durante el desarrollo del 
 - [Mockups](https://drive.google.com/drive/folders/1BODlMFYd0ApW3lKkaTLzoXNnHbXV1kZt?usp=sharing)
 
 - [API](https://drive.google.com/drive/folders/1Rbh4LGe8zHm0lGOfe4U2LFpocHXkWeb-?usp=sharing)
+
+- Drive completo: https://drive.google.com/drive/folders/1B1AsylV7zAEo2Qjr_GznfeDp3a-LdRPK?usp=drive_link
