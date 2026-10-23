@@ -9,4 +9,6 @@ Bienvenido al espacio de documentación de pruebas del sistema del **Club Sporti
 * Repositorio de plantillas base utilizadas para el diseño de la matriz y el registro de incidencias.
 
 ## 🐛 Reporte de Bugs / Defectos
-* **Estado:** 🔄 **En Proceso / En Desarrollo**
+* **| ID | Descripción | Caso | Severidad | Estado | Issue |
+|---|---|---|---|---|---|
+| Bug-login-01 | El token JWT sigue siendo válido después de cerrar sesión | TEST-L-005 | Alta | Abierto | #12 |**
