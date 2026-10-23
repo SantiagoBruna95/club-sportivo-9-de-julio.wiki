@@ -10,6 +10,8 @@ Bienvenido al espacio de documentación de pruebas del sistema del **Club Sporti
 
 ## 🐛 Reporte de Bugs / Defectos
 * **
-| ID           | Descripción                                               | Caso       | Severidad | Estado  | Issue |
-|--------------|-----------------------------------------------------------|------------|-----------|---------|-------|
-| Bug-login-01 | El token JWT sigue siendo válido después de cerrar sesión | TEST-L-005 | Alta      | Abierto | #12   |**
+| ID           | Descripción                                                    | Caso       | Severidad | Estado  | Issue |
+|--------------|----------------------------------------------------------------|------------|-----------|---------|-------|
+| Bug-login-01 | El token JWT sigue siendo válido después de cerrar sesión      | TEST-L-005 | Alta      | Abierto | #12   |
+| Bug-login-02 | El backend responde 403 en lugar de 401 ante un token inválido | TEST-L-010 | Baja      | Abierto | #13   |
+**
