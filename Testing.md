@@ -10,8 +10,10 @@ Bienvenido al espacio de documentación de pruebas del sistema del **Club Sporti
 
 ## 🐛 Reporte de Bugs / Defectos
 * **
-| Bug-login-01 | El token JWT sigue siendo válido después de cerrar sesión      | TEST-L-005  | Alta  | Abierto | #53 |
-| Bug-login-02 | El backend responde 403 en lugar de 401 ante un token inválido | TEST-L-010  | Baja  | Abierto | #54 |
-| Bug-db-01    | El backend responde 404 en lugar de 400 ante datos inválidos   | TEST-DB-001 | Baja  | Abierto | #55 |
-| Bug-db-02    | El backend acepta cantidad 0 al agregar una entrada al carrito | TEST-DB-007 | Media | Abierto | #56 |
+| ID | Descripción | Caso | Severidad | Estado | Issue |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Bug-login-01 | El token JWT sigue siendo válido después de cerrar sesión | TEST-L-005 | Alta | Abierto | #53 |
+| Bug-login-02 | El backend responde 403 en lugar de 401 ante un token inválido | TEST-L-010 | Baja | Abierto | #54 |
+| Bug-db-01 | El backend responde 404 en lugar de 400 ante datos inválidos | TEST-DB-001 | Baja | Abierto | #55 |
+| Bug-db-02 | El backend acepta cantidad 0 al agregar una entrada al carrito | TEST-DB-007 | Media | Abierto | #56 |
 **
