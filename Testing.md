@@ -5,7 +5,7 @@ Bienvenido al espacio de documentación de pruebas del sistema del **Club Sporti
 ## 📋 [Plan de Pruebas](https://docs.google.com/document/d/1aNFo2creRJtlZUKMhGJs4AJJFo348qxwxGPmrYecnE4/edit?tab=t.0#heading=h.uhqr1gmfs8mi)
 * Acceso directo al documento completo que contiene la planificación, estrategia y los casos de prueba generales del sistema.
 
-## 📁 [Plantillas](https://docs.google.com/document/d/1_-b9KIEJNr6_i9Ase_YMrMRdZ2S_zhUdBbRdkS2zwqs/edit?tab=t.0#heading=h.e4rygd5lfan5)
+## 📁 [Plantillas](https://docs.google.com/spreadsheets/d/1qOfSu-OfyUCCTg4YBv-H5qQxTgVgYQQX/edit?usp=drive_link&ouid=106138470430531333956&rtpof=true&sd=true)
 * Repositorio de plantillas base utilizadas para el diseño de la matriz y el registro de incidencias.
 
 ## 🐛 Reporte de Bugs / Defectos
